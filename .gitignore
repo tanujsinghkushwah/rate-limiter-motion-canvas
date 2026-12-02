@@ -1,2 +1,9 @@
 .DS_Store
 *.sw?
+
+# Blender backups & temporary render artifacts
+*.blend1
+*.blend2
+blender/previews/
+blender/frames/
+renders/*-silent.mp4
